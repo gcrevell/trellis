@@ -1,5 +1,5 @@
 export declare const useUser: () => {
-    entity: import("home-assistant-js-websocket").HassEntity;
+    entity: import("home-assistant-js-websocket").HassEntityState;
     id: string;
     is_owner: boolean;
     is_admin: boolean;
