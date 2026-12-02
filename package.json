@@ -30,7 +30,7 @@
     "eslint": "^10.0.0",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.0.0",
-    "home-assistant-js-websocket": "^9.6.0",
+    "home-assistant-js-websocket": "^9.9.0",
     "husky": "^9.1.7",
     "style-loader": "^4.0.0",
     "ts-loader": "^9.6.0",

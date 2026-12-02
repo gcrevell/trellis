@@ -8,6 +8,6 @@ interface HistoryConfig {
 }
 export declare const useHistory: (entityId: string, config?: HistoryConfig) => {
     history: Datum[];
-    entity: import("home-assistant-js-websocket").HassEntity;
+    entity: import("home-assistant-js-websocket").HassEntityState;
 };
 export {};
