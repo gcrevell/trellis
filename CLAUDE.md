@@ -133,8 +133,10 @@ methods ESLint 10 removed, so it's wrapped in `@eslint/compat`'s `fixupPluginRul
 ## TypeScript
 
 TypeScript is held below 7 in `renovate.json`. TypeScript 7 is the native compiler and ships no
-`require('typescript')` API, which typescript-eslint needs here and ts-jest and ts-loader need in
-the card repo. Lift the hold once they support it.
+`require('typescript')` API, which typescript-eslint and ts-loader 9 need here and ts-jest needs in
+the card repo. ts-loader is held below 10 for the same reason: 10 only works with TypeScript 7.1 or
+later. Lift both holds together, once typescript-eslint and ts-jest support TypeScript 7. CI never
+runs webpack here, so a ts-loader that can't compile still passes.
 
 TypeScript 6 changed several defaults, and `tsconfig.json` pins the old ones: `strict: false`
 (`src/` isn't strict-clean, and the card repo's Jest compiles it under the card's options),

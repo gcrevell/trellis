@@ -10,9 +10,14 @@
   "prConcurrentLimit": 1,
   "packageRules": [
     {
-      "description": "TypeScript 7 ships no JS compiler API, which typescript-eslint, ts-jest and ts-loader need. See CLAUDE.md.",
+      "description": "TypeScript 7 ships no JS compiler API, which typescript-eslint, ts-jest and ts-loader 9 need. See CLAUDE.md.",
       "matchPackageNames": ["typescript"],
       "allowedVersions": "<7"
+    },
+    {
+      "description": "ts-loader 10 needs TypeScript 7.1 or later. Lift this together with the TypeScript hold. See CLAUDE.md.",
+      "matchPackageNames": ["ts-loader"],
+      "allowedVersions": "<10"
     }
   ]
 }
